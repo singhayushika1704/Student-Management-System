@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product CRUD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Product Management</h1>
+
+    <!-- Product Form -->
+    <div class="form-container">
+        <h2>Add / Update Product</h2>
+
+        <form>
+            <label>Product Name</label>
+            <input type="text" placeholder="Wireless Mouse">
+
+            <label>Price</label>
+            <input type="number" placeholder="29.99">
+
+            <label>Category</label>
+            <input type="text" placeholder="Electronics">
+
+            <label>
+                <input type="checkbox" checked>
+                In Stock
+            </label>
+
+            <button type="submit">Save Product</button>
+        </form>
+    </div>
+
+    <!-- Product Table -->
+    <div class="table-container">
+        <h2>Product List</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Price</th>
+                    <th>Category</th>
+                    <th>Stock</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Wireless Mouse</td>
+                    <td>₹29.99</td>
+                    <td>Electronics</td>
+                    <td>Available</td>
+                    <td>
+                        <button class="edit">Edit</button>
+                        <button class="delete">Delete</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>
